@@ -60,6 +60,10 @@ public class LifeGame {
                 //Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
                 
                 // TODO set (assign) grid spaces in newGrid according to the rules above
+                
+                if(neighbors == 2 && grid[row][col]) newGrid[row][col] = true;
+                if(neighbors == 3) newGrid[row][col] = true;
+                
               }
           }
           // replace the old grid
