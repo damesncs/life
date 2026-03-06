@@ -52,6 +52,7 @@ class PixelGridPanel extends JPanel{
         this.width = width;
         this.height = height;
         this.d = d;
+		this.grid = new boolean[1][1];
         setBorder(BorderFactory.createLineBorder(Color.black));
     }
 
@@ -67,10 +68,10 @@ class PixelGridPanel extends JPanel{
     public void paintComponent(Graphics g) {
         super.paintComponent(g);       
         g.setColor(Color.BLACK);
-        drawGrid(g, this.grid);
+        drawGrid(g);
     }
     
-    private void drawGrid(Graphics g, boolean[][] grid){    
+    private void drawGrid(Graphics g){    
       for(int row = 0; row < grid.length; row++){
         for(int col = 0; col < grid[0].length; col++){
           if(grid[row][col]){
