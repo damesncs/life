@@ -1,13 +1,10 @@
 import java.awt.Graphics;
 import java.awt.Color;
 import java.awt.Dimension;
-import java.awt.Color;
 import java.awt.Container;
-import java.awt.BorderLayout;
 import javax.swing.BorderFactory;
 import javax.swing.JFrame;
 import javax.swing.JPanel;
-import java.util.Arrays;
 
 public class PixelGrid {
   int ROWS;
