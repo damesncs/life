@@ -39,25 +39,27 @@ public class LifeGame {
                 if(row > 0 && col > 0 && grid[row - 1][col - 1]) neighbors++;
                 // N
                 if(row > 0 && grid[row - 1][col]) neighbors++;
+
+                // TODO check the rest of the neighboring cells
                 // NE
-                if(row > 0 && col < RIGHT_EDGE && grid[row - 1][col + 1]) neighbors++;
+                
                 // E
-                if(col < RIGHT_EDGE && grid[row][col + 1]) neighbors++;
+                
                 // SE
-                if(row < BOTTOM_EDGE && col < RIGHT_EDGE && grid[row + 1][col + 1]) neighbors++;
+                
                 // S
-                if(row < BOTTOM_EDGE && grid[row + 1][col]) neighbors++;
+                
                 // SW
-                if(row < BOTTOM_EDGE && col > 0 && grid[row + 1][col - 1]) neighbors++;
+                
                 // W
-                if(col > 0 && grid[row][col - 1]) neighbors++;
+                
                 
                 //Any live cell with fewer than two live neighbours dies, as if by underpopulation.
                 //Any live cell with two or three live neighbours lives on to the next generation.
                 //Any live cell with more than three live neighbours dies, as if by overpopulation.
                 //Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
                 
-                // TODO set grid spaces in newGrid according to the rules above
+                // TODO set (assign) grid spaces in newGrid according to the rules above
               }
           }
           // replace the old grid
