@@ -71,12 +71,10 @@ class PixelGridPanel extends JPanel{
     }
     
     private void drawGrid(Graphics g, boolean[][] grid){    
-      for(int row = 0; row < grid.length; row++){
-        for(int col = 0; col < grid[0].length; col++){
-          if(grid[row][col]){
-            g.fillRect(d * row, d * col, d, d);
-          }
-        }
-      }
+      // inside of a for loop... 
+      // if(grid[row][col]){
+      //   g.fillRect(d * row, d * col, d, d);
+      // }
+      
     }
 }
